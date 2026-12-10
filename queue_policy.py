@@ -1,7 +1,7 @@
 """Retry policy for a small example queue."""
 
 MAX_ATTEMPTS = 3
-INITIAL_DELAY_SECONDS = 2
+INITIAL_DELAY_SECONDS = 7
 
 
 def retry_delay_seconds(failed_attempt):
